@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SMASH & BURN — Craft Burgers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;600;700&family=Inter:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">SMASH<span>&amp;</span>BURN</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#contact">Find Us</a></li>
+    </ul>
+    <button class="nav-order">Order Now</button>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#hero">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#story">Our Story</a>
+    <a href="#contact">Find Us</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-left">
+      <p class="hero-eyebrow">Crafted with Fire · Since 2019</p>
+      <h1 class="hero-title">
+        <span class="ht-line">THE</span>
+        <span class="ht-line gold">BACON</span>
+        <span class="ht-line">SMASH</span>
+      </h1>
+      <p class="hero-desc">Double smashed patty · Crispy bacon strips · Aged cheddar melt · Brioche bun toasted on iron</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">Explore Menu</button>
+        <button class="btn-ghost" onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">Our Story</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">12</span><span class="stat-label">Signature Burgers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">4.9★</span><span class="stat-label">1,200+ Reviews</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">Daily</span><span class="stat-label">Fresh Ground Beef</span></div>
+      </div>
+    </div>
+    <div class="hero-right" id="heroRight">
+      <div class="burger-wrap" id="burgerWrap">
+        <div class="burger-halo"></div>
+        <div class="steam s1"></div>
+        <div class="steam s2"></div>
+        <div class="steam s3"></div>
+        <img id="heroImg" src="" alt="Bacon Smash Burger" class="hero-burger"/>
+        <div class="burger-plate"></div>
+      </div>
+      <div class="price-tag">₱299</div>
+    </div>
+    <div class="hero-scroll-hint">↓ scroll</div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-bar">
+    <div class="ticker-track" id="ticker">
+      <span>🔥 HAND-SMASHED DAILY &nbsp;·&nbsp; FREE FRIES ON ORDERS OVER ₱500 &nbsp;·&nbsp; 🧀 AGED CHEDDAR &nbsp;·&nbsp; CRISPY BACON EVERY TIME &nbsp;·&nbsp; 🍔 OPEN 11AM–11PM &nbsp;·&nbsp; DINE-IN · TAKEOUT · DELIVERY &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- MENU -->
+  <section id="menu">
+    <div class="section-header">
+      <p class="section-eye">What We Serve</p>
+      <h2 class="section-title">The Menu</h2>
+    </div>
+    <div class="menu-grid" id="menuGrid"></div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story">
+    <div class="story-inner">
+      <div class="story-text">
+        <p class="section-eye">Who We Are</p>
+        <h2 class="section-title">Born from a Grill,<br>Not a Blueprint</h2>
+        <p class="story-body">We started in a 12-sqm kitchen in 2019 — just a cast iron griddle, a bad ventilation fan, and an obsession with the perfect smash. No franchise manuals. No frozen patties. Every burger we serve starts as fresh-ground beef, hand-pressed onto a 450°C iron the moment you order it.</p>
+        <p class="story-body">The crust you hear sizzling? That's the Maillard reaction doing exactly what it's supposed to. We just get out of its way.</p>
+        <div class="story-sig">— Marco & Lea, Founders</div>
+      </div>
+      <div class="story-visual">
+        <div class="story-card sc1">
+          <span class="sc-num">450°C</span>
+          <span class="sc-label">Iron Temperature</span>
+        </div>
+        <div class="story-card sc2">
+          <span class="sc-num">30s</span>
+          <span class="sc-label">Smash Time</span>
+        </div>
+        <div class="story-card sc3">
+          <span class="sc-num">100%</span>
+          <span class="sc-label">Fresh Daily</span>
+        </div>
+        <div class="story-badge">EST.<br>2019</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-header">
+      <p class="section-eye">Visit Us</p>
+      <h2 class="section-title">Find a Branch</h2>
+    </div>
+    <div class="branches">
+      <div class="branch-card reveal">
+        <div class="branch-tag">Main</div>
+        <h3>Downtown</h3>
+        <p>123 Burgos St., Iligan City</p>
+        <p class="branch-hours">Mon–Sun · 11AM–11PM</p>
+        <a class="branch-link" href="#">Get Directions →</a>
+      </div>
+      <div class="branch-card reveal">
+        <div class="branch-tag">New</div>
+        <h3>Northside</h3>
+        <p>45 Del Pilar Ave., Iligan City</p>
+        <p class="branch-hours">Mon–Sun · 11AM–10PM</p>
+        <a class="branch-link" href="#">Get Directions →</a>
+      </div>
+      <div class="branch-card reveal">
+        <div class="branch-tag">Mall</div>
+        <h3>SM Food Hall</h3>
+        <p>SM City Iligan, 2F Food Court</p>
+        <p class="branch-hours">Daily · 10AM–9PM</p>
+        <a class="branch-link" href="#">Get Directions →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">SMASH<span>&amp;</span>BURN</div>
+    <p class="footer-tagline">Crafted with fire. Served with pride.</p>
+    <div class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">TikTok</a>
+    </div>
+    <p class="footer-copy">© 2024 Smash & Burn. All rights reserved.</p>
+  </footer>
+
+  <!-- ORDER MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-img-wrap">
+        <img id="modalImg" src="" alt=""/>
+      </div>
+      <div class="modal-info">
+        <p class="modal-cat" id="modalCat"></p>
+        <h3 class="modal-name" id="modalName"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-footer">
+          <span class="modal-price" id="modalPrice"></span>
+          <button class="btn-primary" onclick="closeModal()">Add to Order</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
